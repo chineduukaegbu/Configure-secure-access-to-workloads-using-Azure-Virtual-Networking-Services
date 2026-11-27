@@ -13,7 +13,7 @@ Reliable internal DNS services
 #
 To address these requirements, I implemented a hub-and-spoke Azure networking architecture using Virtual Networks, Network Security Groups, Azure Firewall, User Defined Routes, and Azure DNS.
 
-</>
+#
 OBJECTIVES
 Design a hub-and-spoke network architecture
 Segment application workloads using subnets
@@ -24,9 +24,9 @@ Implement private name resolution using Azure DNS
 Solution Architecture
 architecture/azure-network-architecture.png
 
-</>
+#
 TECHNOLOGY STACK
-</> Technology	                         </> Purpose
+Technology	                          Purpose
 Azure Virtual Network	                Network segmentation
 Azure VNet Peering	                  Private connectivity
 Azure Network Security Groups	        Traffic filtering
@@ -36,7 +36,7 @@ Azure DNS Zones	                      Name resolution
 Azure Portal	                        Resource deployment
 PowerShell	                          VM deployment automation
 
-</>
+#
 PROJECT PHASES
 Phase	  Description
 Part 1	Create and Configure Virtual Networks
@@ -45,7 +45,7 @@ Part 3	Create and Configure Azure Firewall
 Part 4	Configure Network Routing
 Part 5	Configure DNS Zones
 
-</>
+#
 Detailed Documentation
 part-01-virtual-network/README.md
 part-02-network-security-groups/README.md
@@ -53,7 +53,7 @@ part-03-azure-firewall/README.md
 part-04-network-routing/README.md
 part-05-dns-zones/README.md
 
-</>
+#
 Key Skills Demonstrated
 Azure Network Design
 Hub-and-Spoke Architecture
@@ -64,7 +64,7 @@ Route Table Configuration
 DNS Administration
 Infrastructure Documentation
 
-</>
+#
 Author
 Chinedu Ukaegbu
 Technology Support Officer | Azure Administrator | Cloud Engineer Aspirant
