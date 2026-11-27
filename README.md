@@ -1,8 +1,8 @@
-</>
+#
 PROJECT BACKGROUND
 As part of a cloud infrastructure modernization initiative, I was tasked with designing and securing the network layer for a web application hosted on Microsoft Azure.
 
-</>
+#
 The environment required:
 Network isolation between application components
 Granular control of inbound and outbound traffic
@@ -10,7 +10,7 @@ Centralized inspection of network communications
 Controlled routing through security appliances
 Reliable internal DNS services
 
-</>
+#
 To address these requirements, I implemented a hub-and-spoke Azure networking architecture using Virtual Networks, Network Security Groups, Azure Firewall, User Defined Routes, and Azure DNS.
 
 </>
